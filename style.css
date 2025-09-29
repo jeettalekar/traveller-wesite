@@ -1,0 +1,251 @@
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    .navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background-color: #222;
+  color: black;
+
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color:white;
+  text-decoration: none;
+}
+.logo:hover {
+  color: #ffcc00;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+.underline{
+  text-decoration: underline;
+}
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  font-weight: bold;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #ffcc00;
+}
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f9f9f9;
+      color: #333;
+    }
+    .hero {
+      background: url("hero.jpg") no-repeat center center/cover;
+      height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      color:black;
+      background: rgba(253, 255, 252, 0.5);
+      padding: 10px 20px;
+      border-radius: 10px;
+    }
+    .hero p {
+      margin: 15px 0;
+      font-size: 1.2rem;
+      color: black;
+      background: rgba(253, 255, 252, 0.5);
+      padding: 8px 15px;
+      border-radius: 8px;
+    }
+    .hero button {
+      padding: 10px 20px;
+      border: none;
+      background: #ff5a5f;
+      color: white;
+      font-size: 1.2rem;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .hero button:hover {
+      background: #e63946;
+    }
+.destinations {
+  padding: 60px 80px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.destinations h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: black;
+  font-weight: bold;
+  text-align: center;
+}
+.destinations p{
+  font-size: 1.5rem;
+  margin-bottom: 40px;
+  color: black;
+  font-weight: bold;
+  text-align: center;
+}
+
+.destination-cards {
+  display: grid; 
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-gap: 25px; 
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  text-align: center;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card h3 {
+  font-size: 1.2rem;
+  margin: 15px;
+  color: #222;
+}
+
+.card p {
+  font-size: 1rem;
+  color: black;
+  margin: 0 15px 20px;
+  font-weight: bold;
+}
+.about-section {
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px 80px;
+  background: #fff;
+}
+
+
+.about-content {
+  max-width: 600px;
+}
+
+.about-content h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color:black;
+}
+
+.about-content p {
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: #555;
+}
+.contact{
+  height: 10vh;
+  position: relative;
+  color: black;
+  text-align: center;
+}
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  background-color: white;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+  max-width: 600px;
+  background-color: white;
+  font-weight: bold;
+}
+.contact-section {
+  display: flex;
+  justify-content: center;
+
+}
+.contact-form {
+  width: 50%;
+  padding: 50px;
+  border-radius: 12px;
+}
+
+.contact-form h2 {
+  margin-bottom: 20px;
+  color: black;
+  text-align: center;
+  font-weight: bold;
+}
+.form-group {
+  margin-bottom: 15px;
+}
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+} 
+.btn {
+  background: #ffcc00;
+  color: black;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #e6b800;
+}
+
+
+    footer {
+      width: 100%;
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 1rem;
+    }
+    
